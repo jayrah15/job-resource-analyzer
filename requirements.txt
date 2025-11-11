@@ -1,0 +1,7 @@
+python-dotenv
+openai
+requests
+google-search-results
+fastapi
+uvicorn[standard]
+pydantic
